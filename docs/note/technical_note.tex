@@ -1,0 +1,66 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,graphicx,booktabs,amsmath}
+\usepackage[hidelinks]{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+\setlength{\parskip}{3pt}
+\title{\textbf{dmftread: position-aware DMFT read-outs for panoramic-radiograph tooth detectors, with read-out stress tests on DENTEX}\\[2pt]\large Technical note, version 1.0.0}
+\author{Hossein Boustani Hezarani\\ \small Decadentry \quad ORCID \href{https://orcid.org/0009-0007-8481-0498}{0009-0007-8481-0498}}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+\noindent Detectors that find and number teeth on panoramic radiographs (OPGs) need a read-out rule to produce Decayed, Missing and Filled (DMF) counts. Saravi et al.\ showed that counting tooth boxes without positions overlooked tooth loss in half of the affected radiographs of an external cohort, and that a position-aware read-out found it but over-called missing teeth in some complete dentitions \citep{saravi2026}. We describe \texttt{dmftread}, an independent, tested, detector-agnostic Python implementation of both read-outs with agreement statistics for count endpoints, and test the rules on the public DENTEX 2023 enumeration labels (634 OPGs, 18{,}095 tooth boxes) \citep{hamamci2023}. With the reference boxes used as error-free detections, the count-based rule detected tooth loss in 48.2\% (95\% CI 43.2--53.3) of the 371 affected OPGs, and in 99.2\% when third molars were removed by label; the position-aware rule detected all of it but over-called missing teeth in 10 of 263 complete dentitions, because its overlap check removed overlapping neighbours (some of which may be label errors). Calibrating a simple simulated error model to the paper's over-call rate gives a per-tooth label-shift probability of 0.68\%. Only the missing component is evaluated, and no detector is trained. Research and education use only.
+\end{abstract}
+
+\section{Background}
+The DMFT index summarises caries experience as the number of decayed, missing and filled permanent teeth. A radiographic proxy (rDMFT) can be estimated from an OPG by combining a tooth-status detector with a tooth-numbering detector \citep{saravi2026}. Saravi et al.\ trained both detectors on DENTEX 2023 \citep{hamamci2023} and validated the pipeline on 100 OPGs from Düsseldorf against two dentists. Their main methodological finding concerns the read-out: without numbering, third molars push the number of detected teeth above 28, so $M=\max(0,28-\text{teeth})$ defaults to zero; with a position-aware read-out, tooth loss was detected in 26 of 26 affected OPGs, but missing teeth were over-called in 15 of 74 complete dentitions. The authors' public code contains the count-based version. We built the read-outs as a small library and asked how much of each behaviour comes from the rule itself and how much from detector errors.
+
+\section{Methods}
+\textbf{Software.} \texttt{dmftread} (MIT licence; NumPy and SciPy) implements: (1) the count-based read-out, $D$ and $F$ = caries and filled boxes, $M=\max(0,28-\text{number of status boxes})$; (2) the position-aware read-out following the paper's rules: (i) numbering boxes with confidence $\ge\tau$ are visited in descending confidence and kept if their FDI position is free and they overlap no kept box with IoU $>0.5$; (ii) third molars and the status boxes overlapping them are removed (28-tooth base); (iii) each occupied position takes the status of overlapping status boxes (IoU $\ge0.5$) with precedence Filled $>$ Caries $>$ Healthy; (iv) unmatched status boxes are not counted; (v) $M=28-$occupied positions; plus the paper's sensitivity variant. Where the paper is silent we made and documented choices (e.g.\ each status box goes to the single position it overlaps most). (3) Agreement statistics: ICC(2,1) \citep{shrout1979,mcgraw1996}, conventional and regression-based Bland--Altman limits \citep{bland1986,bland1999}, Wilson intervals \citep{wilson1927}, percentile bootstrap, linear-weighted kappa, component compensation, and Spearman--Brown reliability ceilings \citep{spearman1910,brown1910}. A command-line interface reads detector boxes as JSON and writes per-radiograph counts. 26 tests (ICC checked against the Shrout--Fleiss example and \texttt{pingouin}; Wilson intervals reproduce the paper's 87--100\% for 26/26) run in CI on Python 3.10--3.12.
+
+\textbf{Data.} The DENTEX 2023 quadrant-enumeration partition (634 OPGs, every tooth boxed and labelled by quadrant and tooth) is distributed under CC BY-NC-SA 4.0 per its dataset card; a script downloads only the annotation files (about 8\,MB) by HTTP range requests and checks their SHA-256. No images are used and no data are redistributed. Truth $M$ is $28$ minus the number of distinct non-third-molar positions labelled. This is the partition the paper used to train its numbering detector, so it is not an independent cohort.
+
+\textbf{Experiments} (pre-specified in \texttt{docs/SPEC.md}). E1: reference boxes as error-free detections for the count-based rule (with and without class-agnostic NMS, and with third molars removed by label) and the position-aware rule (with and without the overlap check). Because truth and detections come from the same labels, E1 tests only the rules. E2: simulated numbering errors added to the reference boxes: per-tooth miss probability $\{0,0.01,0.03\}$, neighbour label-shift probability $\{0,\ldots,0.10\}$, 5\% low-confidence duplicates, 0.5 false positives per OPG and 3\% box jitter; status boxes from the reference with the same miss rate; 5 replicates. E3: the label-shift probability at which the position-aware specificity in complete dentitions equals the paper's 59/74 (20 replicates on the 263 complete dentitions). E4--E5: sensitivity to $\tau$ and to the overlap threshold of rule (i). E6: reliability ceilings from the paper's inter-rater values. All analyses run in about 1.5 minutes on two CPU cores with fixed seeds; re-runs were byte-identical.
+
+\section{Results}
+DENTEX OPGs had a mean of 28.5 tooth boxes (range 6--40); 381 had more than 28 and 371 had at least one missing tooth on the 28-tooth base (mean $M$ 1.89).
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{lcccc}
+\toprule
+Read-out (error-free boxes) & Sensitivity & Specificity & $M=0$ (true 263) & MAE \\
+\midrule
+Count-based & 48.2\% (43.2--53.3) & 100\% & 455 & 0.860 \\
+Count-based + NMS & 48.5\% & 100\% & 454 & 0.849 \\
+Count-based, third molars removed & 99.2\% & 100\% & 266 & 0.039 \\
+Position-aware (IoU 0.5) & 100\% & 96.2\% (93.1--97.9) & 253 & 0.041 \\
+Position-aware, overlap check off & 100\% & 100\% & 263 & 0.000 \\
+\bottomrule
+\end{tabular}
+\caption{E1, missing component, 634 DENTEX OPGs (371 with tooth loss). \texttt{results/e1\_error\_free.json}.}
+\end{table}
+
+\textbf{Count-based rule.} With perfect detections the count-based rule detected tooth loss in 48.2\% of affected OPGs (paper, external cohort: 13 of 26), and removing third molars alone restored 99.2\%. This agrees with the paper's explanation that third molars, not duplicate boxes, drive the count above 28.
+
+\textbf{Overlap check of rule (i).} 38 pairs of different teeth in the reference overlapped with IoU $>0.5$, mostly neighbouring premolars and canines. With these boxes as detections, the position-aware rule over-called missing teeth in 10 of 263 complete dentitions and changed $M$ in 26 of 634 OPGs; with a threshold of 0.7, in 1 and 2. Some pairs may be label errors (one pair is non-adjacent, 37/41, and four overlap with IoU $>0.8$); the images would be needed to decide. Under simulated errors (label-shift probability 0.75\%, 5\% duplicates, 0.5 false positives, 3 replicates), raising the threshold from 0.5 to 0.7 lowered the MAE of $M$ from 0.248 to 0.205.
+
+\begin{figure}[t]
+\centering\includegraphics[width=0.92\linewidth]{../figures/e2_simulation.png}
+\caption{E2: position-aware specificity in complete dentitions (left) and sensitivity for any tooth loss (right; dashed: count-based) against the per-tooth label-shift probability, for three miss rates. Dotted line: the paper's 59/74. 5 replicates $\times$ 634 OPGs per point; \texttt{results/e2\_simulation\_grid.json}.}
+\end{figure}
+
+\textbf{Simulated errors.} Position-aware sensitivity stayed at 99.6--100\% across the grid, whereas specificity fell quickly with label shifts and misses (no misses: 95.9\% at 0, 74.8\% at 1\%, 22.8\% at 5\% label shifts). Calibrating the label-shift probability to the paper's specificity gave 0.68\% (0.36--1.18\% across the Wilson interval 69.2--87.3\%). This is a one-parameter fit, not a prediction. The fit is imperfect: the model produced about 1.1 false missing teeth per over-called OPG, against 2.7 in the paper (41 in 15), which suggests that real errors cluster (the paper found them concentrated at premolar positions) rather than occur independently. Replicate spread is not reported; with fixed seeds, re-runs were identical. The zero-error cell of E2 (specificity 95.9\%) differs slightly from E1 (96.2\%) because E2 adds duplicates, false positives and jitter. Confidence thresholds from 0.01 to 0.5 changed the MAE of $M$ by less than 0.05 when simulated correct boxes score $U(0.6,1)$, shifted labels $U(0.3,0.9)$, duplicates $U(0.05,0.5)$ and false positives $U(0.01,0.3)$.
+
+\textbf{Reliability ceilings.} Treating the paper's inter-rater ICC for the total (0.876) and inter-rater $r$ for decayed teeth (0.16) as single-rater reliabilities, a two-rater mean reference limits the attainable correlation to 0.966 and 0.525. The paper states the same kind of ceiling as ``roughly 0.97'' for the total and ``about 0.44'' for decayed teeth; the input behind its decayed value is not stated.
+
+\section{Limitations}
+No detector was trained and the Düsseldorf cohort is not public, so the paper's external validation is not reproduced. DENTEX labels serve as both detections and truth in E1, and an unlabelled tooth counts as missing. Only the missing component is studied: DENTEX has no restoration labels and its caries labels are in another partition. Tooth loss is far more common in DENTEX (371/634) than in the paper's cohort (26/100). The error model is deliberately simple (independent errors, fixed score ranges), so its numbers describe the rules rather than any network. \texttt{dmftread} is not a medical device.
+
+\section{Availability}
+Code, tests, results files and figures: \url{https://github.com/Decadentry/dmftread} (MIT). Software DOI: 10.5281/zenodo.XXXXXXX. Every number in this note comes from \texttt{results/*.json}. This is an independent implementation written from the text of \citep{saravi2026}; it is not endorsed by its authors.
+
+{\small\bibliographystyle{unsrtnat}\bibliography{refs}}
+\end{document}

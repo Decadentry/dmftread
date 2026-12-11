@@ -1,0 +1,366 @@
+{
+  "error_free": [
+    {
+      "position_iou": 0.3,
+      "opg_with_any_error": 381,
+      "complete_dentitions_overcalled": 170,
+      "n": 634,
+      "mae": 1.2902208201892744,
+      "bias": 1.2902208201892744,
+      "exact": 0.3990536277602524,
+      "within1": 0.6545741324921136,
+      "assigned_M0": 93,
+      "truth_M0": 263,
+      "sensitivity_tooth_loss": 1.0,
+      "sensitivity_ci": [
+        0.989751777103899,
+        1.0
+      ],
+      "specificity_tooth_loss": 0.35361216730038025,
+      "specificity_ci": [
+        0.29831790427906074,
+        0.4131212388724513
+      ],
+      "false_missing_teeth_per_overcalled_opg": 2.211764705882353,
+      "mae_in_tooth_loss": 1.1913746630727762,
+      "exact_in_tooth_loss": 0.431266846361186,
+      "icc_a1": 0.759122891293905,
+      "loa": [
+        -1.5917686125612942,
+        4.172210252939843
+      ]
+    },
+    {
+      "position_iou": 0.4,
+      "opg_with_any_error": 119,
+      "complete_dentitions_overcalled": 55,
+      "n": 634,
+      "mae": 0.222397476340694,
+      "bias": 0.222397476340694,
+      "exact": 0.8123028391167192,
+      "within1": 0.9716088328075709,
+      "assigned_M0": 208,
+      "truth_M0": 263,
+      "sensitivity_tooth_loss": 1.0,
+      "sensitivity_ci": [
+        0.989751777103899,
+        1.0
+      ],
+      "specificity_tooth_loss": 0.7908745247148289,
+      "specificity_ci": [
+        0.7377123596402089,
+        0.835661810461332
+      ],
+      "false_missing_teeth_per_overcalled_opg": 1.1272727272727272,
+      "mae_in_tooth_loss": 0.21293800539083557,
+      "exact_in_tooth_loss": 0.8274932614555256,
+      "icc_a1": 0.9767458421430104,
+      "loa": [
+        -0.7741581538550981,
+        1.218953106536486
+      ]
+    },
+    {
+      "position_iou": 0.5,
+      "opg_with_any_error": 26,
+      "complete_dentitions_overcalled": 10,
+      "n": 634,
+      "mae": 0.04100946372239748,
+      "bias": 0.04100946372239748,
+      "exact": 0.9589905362776026,
+      "within1": 1.0,
+      "assigned_M0": 253,
+      "truth_M0": 263,
+      "sensitivity_tooth_loss": 1.0,
+      "sensitivity_ci": [
+        0.989751777103899,
+        1.0
+      ],
+      "specificity_tooth_loss": 0.9619771863117871,
+      "specificity_ci": [
+        0.9314352116464724,
+        0.9792178820442101
+      ],
+      "false_missing_teeth_per_overcalled_opg": 1.0,
+      "mae_in_tooth_loss": 0.0431266846361186,
+      "exact_in_tooth_loss": 0.9568733153638814,
+      "icc_a1": 0.9968626748280071,
+      "loa": [
+        -0.3479891476703753,
+        0.4300080751151703
+      ]
+    },
+    {
+      "position_iou": 0.6,
+      "opg_with_any_error": 8,
+      "complete_dentitions_overcalled": 3,
+      "n": 634,
+      "mae": 0.012618296529968454,
+      "bias": 0.012618296529968454,
+      "exact": 0.9873817034700315,
+      "within1": 1.0,
+      "assigned_M0": 260,
+      "truth_M0": 263,
+      "sensitivity_tooth_loss": 1.0,
+      "sensitivity_ci": [
+        0.989751777103899,
+        1.0
+      ],
+      "specificity_tooth_loss": 0.9885931558935361,
+      "specificity_ci": [
+        0.9670055016142537,
+        0.9961132024125176
+      ],
+      "false_missing_teeth_per_overcalled_opg": 1.0,
+      "mae_in_tooth_loss": 0.013477088948787063,
+      "exact_in_tooth_loss": 0.9865229110512129,
+      "icc_a1": 0.9990292788216396,
+      "loa": [
+        -0.20633008917436507,
+        0.231566682234302
+      ]
+    },
+    {
+      "position_iou": 0.7,
+      "opg_with_any_error": 2,
+      "complete_dentitions_overcalled": 1,
+      "n": 634,
+      "mae": 0.0031545741324921135,
+      "bias": 0.0031545741324921135,
+      "exact": 0.9968454258675079,
+      "within1": 1.0,
+      "assigned_M0": 262,
+      "truth_M0": 263,
+      "sensitivity_tooth_loss": 1.0,
+      "sensitivity_ci": [
+        0.989751777103899,
+        1.0
+      ],
+      "specificity_tooth_loss": 0.9961977186311787,
+      "specificity_ci": [
+        0.9787803900540141,
+        0.9993284883544965
+      ],
+      "false_missing_teeth_per_overcalled_opg": 1.0,
+      "mae_in_tooth_loss": 0.0026954177897574125,
+      "exact_in_tooth_loss": 0.9973045822102425,
+      "icc_a1": 0.9997562736434782,
+      "loa": [
+        -0.10684300429859594,
+        0.11315215256358016
+      ]
+    },
+    {
+      "position_iou": 1.0,
+      "opg_with_any_error": 0,
+      "complete_dentitions_overcalled": 0,
+      "n": 634,
+      "mae": 0.0,
+      "bias": 0.0,
+      "exact": 1.0,
+      "within1": 1.0,
+      "assigned_M0": 263,
+      "truth_M0": 263,
+      "sensitivity_tooth_loss": 1.0,
+      "sensitivity_ci": [
+        0.989751777103899,
+        1.0
+      ],
+      "specificity_tooth_loss": 1.0,
+      "specificity_ci": [
+        0.9856039655993808,
+        0.9999999999999999
+      ],
+      "false_missing_teeth_per_overcalled_opg": 0.0,
+      "mae_in_tooth_loss": 0.0,
+      "exact_in_tooth_loss": 1.0,
+      "icc_a1": 0.9999999999999998,
+      "loa": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "simulated": [
+    {
+      "p_dup": 0.05,
+      "p_shift": 0.0075,
+      "position_iou": 0.5,
+      "n": 1902,
+      "mae": 0.2476340694006309,
+      "bias": 0.19400630914826497,
+      "exact": 0.7786540483701367,
+      "within1": 0.9747634069400631,
+      "assigned_M0": 615,
+      "truth_M0": 789,
+      "sensitivity_tooth_loss": 0.9964061096136568,
+      "sensitivity_ci": [
+        0.990795822546054,
+        0.9986015456057358
+      ],
+      "specificity_tooth_loss": 0.7743979721166033,
+      "specificity_ci": [
+        0.7439437632295682,
+        0.80219316639576
+      ],
+      "false_missing_teeth_per_overcalled_opg": 1.1292134831460674,
+      "mae_in_tooth_loss": 0.24258760107816713,
+      "exact_in_tooth_loss": 0.7816711590296496,
+      "icc_a1": 0.9766627887138567,
+      "loa": [
+        -0.8146115489235807,
+        1.2026241672201106
+      ]
+    },
+    {
+      "p_dup": 0.05,
+      "p_shift": 0.0075,
+      "position_iou": 0.6,
+      "n": 1902,
+      "mae": 0.21503680336487907,
+      "bias": 0.16035751840168244,
+      "exact": 0.8049421661409043,
+      "within1": 0.980546792849632,
+      "assigned_M0": 636,
+      "truth_M0": 789,
+      "sensitivity_tooth_loss": 0.9964061096136568,
+      "sensitivity_ci": [
+        0.990795822546054,
+        0.9986015456057358
+      ],
+      "specificity_tooth_loss": 0.8010139416983524,
+      "specificity_ci": [
+        0.7717273752030274,
+        0.827383575309746
+      ],
+      "false_missing_teeth_per_overcalled_opg": 1.1210191082802548,
+      "mae_in_tooth_loss": 0.20934411500449238,
+      "exact_in_tooth_loss": 0.8077268643306379,
+      "icc_a1": 0.9800659555264754,
+      "loa": [
+        -0.7805504731095632,
+        1.101265509912928
+      ]
+    },
+    {
+      "p_dup": 0.05,
+      "p_shift": 0.0075,
+      "position_iou": 0.7,
+      "n": 1902,
+      "mae": 0.20504731861198738,
+      "bias": 0.15036803364879076,
+      "exact": 0.81335436382755,
+      "within1": 0.982124079915878,
+      "assigned_M0": 641,
+      "truth_M0": 789,
+      "sensitivity_tooth_loss": 0.9964061096136568,
+      "sensitivity_ci": [
+        0.990795822546054,
+        0.9986015456057358
+      ],
+      "specificity_tooth_loss": 0.8073510773130546,
+      "specificity_ci": [
+        0.7783698332700538,
+        0.8333539793587782
+      ],
+      "false_missing_teeth_per_overcalled_opg": 1.118421052631579,
+      "mae_in_tooth_loss": 0.1976639712488769,
+      "exact_in_tooth_loss": 0.8176100628930818,
+      "icc_a1": 0.9810215018422019,
+      "loa": [
+        -0.7698045716383721,
+        1.0705406389359537
+      ]
+    },
+    {
+      "p_dup": 0.2,
+      "p_shift": 0.0075,
+      "position_iou": 0.5,
+      "n": 1902,
+      "mae": 0.2245005257623554,
+      "bias": 0.16035751840168244,
+      "exact": 0.7975814931650894,
+      "within1": 0.9784437434279706,
+      "assigned_M0": 644,
+      "truth_M0": 789,
+      "sensitivity_tooth_loss": 0.995507637017071,
+      "sensitivity_ci": [
+        0.989526953160453,
+        0.9980796505240935
+      ],
+      "specificity_tooth_loss": 0.8098859315589354,
+      "specificity_ci": [
+        0.7810299541557573,
+        0.835739003319498
+      ],
+      "false_missing_teeth_per_overcalled_opg": 1.14,
+      "mae_in_tooth_loss": 0.23000898472596587,
+      "exact_in_tooth_loss": 0.788858939802336,
+      "icc_a1": 0.9790377595807955,
+      "loa": [
+        -0.8080687607589165,
+        1.1287837975622814
+      ]
+    },
+    {
+      "p_dup": 0.2,
+      "p_shift": 0.0075,
+      "position_iou": 0.6,
+      "n": 1902,
+      "mae": 0.19926393270241852,
+      "bias": 0.13301787592008413,
+      "exact": 0.8175604626708728,
+      "within1": 0.9837013669821241,
+      "assigned_M0": 660,
+      "truth_M0": 789,
+      "sensitivity_tooth_loss": 0.995507637017071,
+      "sensitivity_ci": [
+        0.989526953160453,
+        0.9980796505240935
+      ],
+      "specificity_tooth_loss": 0.8301647655259823,
+      "specificity_ci": [
+        0.8023794360185745,
+        0.8547506802280675
+      ],
+      "false_missing_teeth_per_overcalled_opg": 1.126865671641791,
+      "mae_in_tooth_loss": 0.20485175202156333,
+      "exact_in_tooth_loss": 0.8086253369272237,
+      "icc_a1": 0.9816699123793015,
+      "loa": [
+        -0.7787177060675667,
+        1.0447534579077349
+      ]
+    },
+    {
+      "p_dup": 0.2,
+      "p_shift": 0.0075,
+      "position_iou": 0.7,
+      "n": 1902,
+      "mae": 0.19663512092534174,
+      "bias": 0.12302839116719243,
+      "exact": 0.8196635120925342,
+      "within1": 0.9842271293375394,
+      "assigned_M0": 663,
+      "truth_M0": 789,
+      "sensitivity_tooth_loss": 0.9937106918238994,
+      "sensitivity_ci": [
+        0.9870749047877743,
+        0.9969501699622862
+      ],
+      "specificity_tooth_loss": 0.8314321926489227,
+      "specificity_ci": [
+        0.803718037576605,
+        0.8559346510932487
+      ],
+      "false_missing_teeth_per_overcalled_opg": 1.1278195488721805,
+      "mae_in_tooth_loss": 0.20125786163522014,
+      "exact_in_tooth_loss": 0.8113207547169812,
+      "icc_a1": 0.9818991747000361,
+      "loa": [
+        -0.7863379006017251,
+        1.03239468293611
+      ]
+    }
+  ]
+}

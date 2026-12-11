@@ -1,0 +1,14 @@
+{
+  "title": "dmftread: position-aware DMFT read-outs and agreement statistics for dental detectors",
+  "upload_type": "software",
+  "description": "Detector-agnostic Python implementation of count-based and position-aware DMFT read-outs from tooth-numbering and tooth-status detections on panoramic radiographs (following Saravi et al., Clin Oral Investig 2026), with read-out stress tests on DENTEX 2023 reference enumeration boxes, a simple detector-error simulator and agreement statistics for count endpoints. Research and education use only; not a medical device.",
+  "creators": [
+    {"name": "Boustani Hezarani, Hossein", "orcid": "0009-0007-8481-0498", "affiliation": "Decadentry"}
+  ],
+  "license": "MIT",
+  "keywords": ["dental AI", "panoramic radiograph", "DMFT", "tooth numbering", "FDI", "object detection", "agreement", "Bland-Altman", "oral health"],
+  "related_identifiers": [
+    {"identifier": "10.1007/s00784-026-07214-x", "relation": "isDerivedFrom", "scheme": "doi"},
+    {"identifier": "arXiv:2305.19112", "relation": "references", "scheme": "arxiv"}
+  ]
+}

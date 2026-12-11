@@ -1,0 +1,504 @@
+{
+  "cohort": {
+    "n_opg": 634,
+    "n_tooth_boxes": 18095,
+    "opg_with_duplicate_position_labels": 16,
+    "pairs_of_different_teeth_with_iou_gt_0.5": 38,
+    "overlap_pairs_non_adjacent": 1,
+    "overlap_pairs_iou_gt_0.8": 4,
+    "boxes_per_opg_mean": 28.541009463722396,
+    "boxes_per_opg_range": [
+      6,
+      40
+    ],
+    "opg_with_more_than_28_boxes": 381,
+    "third_molars_per_opg_mean": 2.3722397476340693,
+    "truth_M_mean": 1.889589905362776,
+    "truth_M_max": 22,
+    "opg_with_tooth_loss": 371,
+    "opg_with_3plus_missing": 172,
+    "source": "DENTEX 2023 training_data/quadrant_enumeration (CC BY-NC-SA 4.0); ground-truth boxes used as error-free detections"
+  },
+  "readouts": {
+    "count_based": {
+      "n": 634,
+      "mae": 0.8596214511041009,
+      "bias": -0.8596214511041009,
+      "exact": 0.5205047318611987,
+      "within1": 0.7460567823343849,
+      "assigned_M0": 455,
+      "truth_M0": 263,
+      "sensitivity_tooth_loss": 0.48247978436657685,
+      "sensitivity_ci": [
+        0.4320733473711371,
+        0.5332453235120148
+      ],
+      "specificity_tooth_loss": 1.0,
+      "specificity_ci": [
+        0.9856039655993808,
+        0.9999999999999999
+      ],
+      "false_missing_teeth_per_overcalled_opg": 0.0,
+      "mae_in_tooth_loss": 1.4690026954177897,
+      "exact_in_tooth_loss": 0.18059299191374664,
+      "icc_a1": 0.837836565436251,
+      "loa": [
+        -3.0471654789973734,
+        1.3279225767891716
+      ]
+    },
+    "count_based_nms": {
+      "n": 634,
+      "mae": 0.8485804416403786,
+      "bias": -0.8359621451104101,
+      "exact": 0.5252365930599369,
+      "within1": 0.750788643533123,
+      "assigned_M0": 454,
+      "truth_M0": 263,
+      "sensitivity_tooth_loss": 0.48517520215633425,
+      "sensitivity_ci": [
+        0.4347324019367365,
+        0.5359218580413151
+      ],
+      "specificity_tooth_loss": 1.0,
+      "specificity_ci": [
+        0.9856039655993808,
+        0.9999999999999999
+      ],
+      "false_missing_teeth_per_overcalled_opg": 0.0,
+      "mae_in_tooth_loss": 1.4501347708894878,
+      "exact_in_tooth_loss": 0.18867924528301888,
+      "icc_a1": 0.8419691114863761,
+      "loa": [
+        -3.0324125870808114,
+        1.360488296859991
+      ]
+    },
+    "count_based_third_molars_removed_oracle": {
+      "n": 634,
+      "mae": 0.03943217665615142,
+      "bias": -0.03943217665615142,
+      "exact": 0.9810725552050473,
+      "within1": 0.9936908517350158,
+      "assigned_M0": 266,
+      "truth_M0": 263,
+      "sensitivity_tooth_loss": 0.9919137466307277,
+      "sensitivity_ci": [
+        0.9764988006818446,
+        0.9972462091373554
+      ],
+      "specificity_tooth_loss": 1.0,
+      "specificity_ci": [
+        0.9856039655993808,
+        0.9999999999999999
+      ],
+      "false_missing_teeth_per_overcalled_opg": 0.0,
+      "mae_in_tooth_loss": 0.0673854447439353,
+      "exact_in_tooth_loss": 0.967654986522911,
+      "icc_a1": 0.9885618702194187,
+      "loa": [
+        -0.7867092070249523,
+        0.7078448537126495
+      ]
+    },
+    "position_aware": {
+      "n": 634,
+      "mae": 0.04100946372239748,
+      "bias": 0.04100946372239748,
+      "exact": 0.9589905362776026,
+      "within1": 1.0,
+      "assigned_M0": 253,
+      "truth_M0": 263,
+      "sensitivity_tooth_loss": 1.0,
+      "sensitivity_ci": [
+        0.989751777103899,
+        1.0
+      ],
+      "specificity_tooth_loss": 0.9619771863117871,
+      "specificity_ci": [
+        0.9314352116464724,
+        0.9792178820442101
+      ],
+      "false_missing_teeth_per_overcalled_opg": 1.0,
+      "mae_in_tooth_loss": 0.0431266846361186,
+      "exact_in_tooth_loss": 0.9568733153638814,
+      "icc_a1": 0.9968626748280071,
+      "loa": [
+        -0.3479891476703753,
+        0.4300080751151703
+      ],
+      "complete_dentitions_overcalled": 10
+    },
+    "position_aware_rule_i_off": {
+      "n": 634,
+      "mae": 0.0,
+      "bias": 0.0,
+      "exact": 1.0,
+      "within1": 1.0,
+      "assigned_M0": 263,
+      "truth_M0": 263,
+      "sensitivity_tooth_loss": 1.0,
+      "sensitivity_ci": [
+        0.989751777103899,
+        1.0
+      ],
+      "specificity_tooth_loss": 1.0,
+      "specificity_ci": [
+        0.9856039655993808,
+        0.9999999999999999
+      ],
+      "false_missing_teeth_per_overcalled_opg": 0.0,
+      "mae_in_tooth_loss": 0.0,
+      "exact_in_tooth_loss": 1.0,
+      "icc_a1": 0.9999999999999998,
+      "loa": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "overlap_pairs": [
+    {
+      "image": "train_131.png",
+      "pair": [
+        14,
+        15
+      ],
+      "iou": 0.621,
+      "adjacent": true
+    },
+    {
+      "image": "train_165.png",
+      "pair": [
+        44,
+        45
+      ],
+      "iou": 0.55,
+      "adjacent": true
+    },
+    {
+      "image": "train_183.png",
+      "pair": [
+        44,
+        45
+      ],
+      "iou": 0.504,
+      "adjacent": true
+    },
+    {
+      "image": "train_192.png",
+      "pair": [
+        12,
+        13
+      ],
+      "iou": 0.508,
+      "adjacent": true
+    },
+    {
+      "image": "train_212.png",
+      "pair": [
+        13,
+        14
+      ],
+      "iou": 0.526,
+      "adjacent": true
+    },
+    {
+      "image": "train_219.png",
+      "pair": [
+        15,
+        16
+      ],
+      "iou": 0.512,
+      "adjacent": true
+    },
+    {
+      "image": "train_247.png",
+      "pair": [
+        37,
+        41
+      ],
+      "iou": 0.723,
+      "adjacent": false
+    },
+    {
+      "image": "train_247.png",
+      "pair": [
+        41,
+        42
+      ],
+      "iou": 0.839,
+      "adjacent": true
+    },
+    {
+      "image": "train_249.png",
+      "pair": [
+        23,
+        24
+      ],
+      "iou": 0.555,
+      "adjacent": true
+    },
+    {
+      "image": "train_287.png",
+      "pair": [
+        12,
+        13
+      ],
+      "iou": 0.579,
+      "adjacent": true
+    },
+    {
+      "image": "train_290.png",
+      "pair": [
+        41,
+        42
+      ],
+      "iou": 0.61,
+      "adjacent": true
+    },
+    {
+      "image": "train_335.png",
+      "pair": [
+        13,
+        14
+      ],
+      "iou": 0.549,
+      "adjacent": true
+    },
+    {
+      "image": "train_348.png",
+      "pair": [
+        23,
+        24
+      ],
+      "iou": 0.558,
+      "adjacent": true
+    },
+    {
+      "image": "train_355.png",
+      "pair": [
+        34,
+        35
+      ],
+      "iou": 0.501,
+      "adjacent": true
+    },
+    {
+      "image": "train_366.png",
+      "pair": [
+        23,
+        24
+      ],
+      "iou": 0.549,
+      "adjacent": true
+    },
+    {
+      "image": "train_386.png",
+      "pair": [
+        43,
+        44
+      ],
+      "iou": 0.504,
+      "adjacent": true
+    },
+    {
+      "image": "train_402.png",
+      "pair": [
+        34,
+        35
+      ],
+      "iou": 0.502,
+      "adjacent": true
+    },
+    {
+      "image": "train_42.png",
+      "pair": [
+        44,
+        45
+      ],
+      "iou": 0.607,
+      "adjacent": true
+    },
+    {
+      "image": "train_43.png",
+      "pair": [
+        43,
+        44
+      ],
+      "iou": 0.521,
+      "adjacent": true
+    },
+    {
+      "image": "train_466.png",
+      "pair": [
+        15,
+        16
+      ],
+      "iou": 0.787,
+      "adjacent": true
+    },
+    {
+      "image": "train_466.png",
+      "pair": [
+        16,
+        17
+      ],
+      "iou": 0.864,
+      "adjacent": true
+    },
+    {
+      "image": "train_492.png",
+      "pair": [
+        15,
+        16
+      ],
+      "iou": 0.6,
+      "adjacent": true
+    },
+    {
+      "image": "train_492.png",
+      "pair": [
+        16,
+        17
+      ],
+      "iou": 0.532,
+      "adjacent": true
+    },
+    {
+      "image": "train_506.png",
+      "pair": [
+        31,
+        32
+      ],
+      "iou": 0.753,
+      "adjacent": true
+    },
+    {
+      "image": "train_506.png",
+      "pair": [
+        32,
+        33
+      ],
+      "iou": 0.709,
+      "adjacent": true
+    },
+    {
+      "image": "train_506.png",
+      "pair": [
+        33,
+        34
+      ],
+      "iou": 0.661,
+      "adjacent": true
+    },
+    {
+      "image": "train_506.png",
+      "pair": [
+        34,
+        35
+      ],
+      "iou": 0.639,
+      "adjacent": true
+    },
+    {
+      "image": "train_506.png",
+      "pair": [
+        35,
+        36
+      ],
+      "iou": 0.678,
+      "adjacent": true
+    },
+    {
+      "image": "train_506.png",
+      "pair": [
+        36,
+        37
+      ],
+      "iou": 0.851,
+      "adjacent": true
+    },
+    {
+      "image": "train_506.png",
+      "pair": [
+        37,
+        38
+      ],
+      "iou": 0.817,
+      "adjacent": true
+    },
+    {
+      "image": "train_506.png",
+      "pair": [
+        31,
+        41
+      ],
+      "iou": 0.741,
+      "adjacent": true
+    },
+    {
+      "image": "train_539.png",
+      "pair": [
+        14,
+        15
+      ],
+      "iou": 0.605,
+      "adjacent": true
+    },
+    {
+      "image": "train_547.png",
+      "pair": [
+        13,
+        14
+      ],
+      "iou": 0.566,
+      "adjacent": true
+    },
+    {
+      "image": "train_559.png",
+      "pair": [
+        34,
+        35
+      ],
+      "iou": 0.623,
+      "adjacent": true
+    },
+    {
+      "image": "train_585.png",
+      "pair": [
+        15,
+        16
+      ],
+      "iou": 0.501,
+      "adjacent": true
+    },
+    {
+      "image": "train_614.png",
+      "pair": [
+        33,
+        34
+      ],
+      "iou": 0.534,
+      "adjacent": true
+    },
+    {
+      "image": "train_616.png",
+      "pair": [
+        27,
+        28
+      ],
+      "iou": 0.578,
+      "adjacent": true
+    },
+    {
+      "image": "train_628.png",
+      "pair": [
+        14,
+        15
+      ],
+      "iou": 0.563,
+      "adjacent": true
+    }
+  ]
+}

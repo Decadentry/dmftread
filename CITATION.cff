@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite the source paper."
+title: "dmftread: position-aware DMFT read-outs and agreement statistics for dental detectors"
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/Decadentry/dmftread"
+authors:
+  - family-names: "Boustani Hezarani"
+    given-names: "Hossein"
+    orcid: "https://orcid.org/0009-0007-8481-0498"
+    affiliation: "Decadentry"
+keywords:
+  - dental AI
+  - panoramic radiograph
+  - DMFT
+  - tooth numbering
+  - agreement
+references:
+  - type: article
+    title: "Development and external validation of an AI pipeline for automated estimation of a radiographic DMFT (rDMFT) score from panoramic radiographs: a feasibility study"
+    authors:
+      - family-names: Saravi
+        given-names: Babak
+      - family-names: Shavlokhova
+        given-names: Veronika
+      - family-names: Türky
+        given-names: A.
+      - family-names: Singh
+        given-names: D. D.
+      - family-names: Schrader
+        given-names: F.
+      - family-names: Vollmer
+        given-names: A.
+      - family-names: Kübler
+        given-names: N.
+      - family-names: Sproll
+        given-names: C.
+      - family-names: Schorn
+        given-names: L.
+    journal: "Clinical Oral Investigations"
+    volume: 30
+    issue: 11
+    start: 527
+    year: 2026
+    doi: "10.1007/s00784-026-07214-x"
+  - type: article
+    title: "DENTEX: Dental Enumeration and Tooth Pathosis Detection Benchmark for Panoramic X-ray"
+    authors:
+      - family-names: Hamamci
+        given-names: Ibrahim Ethem
+    year: 2023
+    url: "https://arxiv.org/abs/2305.19112"

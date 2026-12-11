@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dmftread"
+version = "1.0.0"
+description = "Position-aware DMFT read-outs from tooth-numbering and tooth-status detections on panoramic radiographs, with read-out stress tests and agreement statistics"
+readme = "README.md"
+license = "MIT"
+authors = [{name = "Hossein Boustani Hezarani"}]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23", "scipy>=1.9"]
+keywords = ["dental AI", "panoramic radiograph", "DMFT", "tooth numbering", "FDI", "object detection", "agreement", "Bland-Altman", "ICC", "oral health"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4", "pingouin>=0.5"]
+experiments = ["matplotlib>=3.6", "requests>=2.28"]
+
+[project.scripts]
+dmftread = "dmftread.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff.lint.per-file-ignores]
+"experiments/*" = ["E501"]

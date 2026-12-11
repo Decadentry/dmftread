@@ -1,0 +1,23 @@
+{
+  "total_icc": {
+    "single_rater": 0.876,
+    "mean_of_two": 0.933901918976546,
+    "max_correlation": 0.9663860093029835
+  },
+  "decayed_r": {
+    "single_rater": 0.16,
+    "mean_of_two": 0.2758620689655173,
+    "max_correlation": 0.5252257314388903
+  },
+  "missing_r": {
+    "single_rater": 0.995,
+    "mean_of_two": 0.9974937343358395,
+    "max_correlation": 0.998746081011505
+  },
+  "filled_r": {
+    "single_rater": 0.992,
+    "mean_of_two": 0.9959839357429718,
+    "max_correlation": 0.9979899477163945
+  },
+  "source": "inter-rater values reported in Saravi et al. 2026 (Table 1 and Results); Spearman-Brown with k = 2"
+}

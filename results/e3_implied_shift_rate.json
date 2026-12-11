@@ -1,0 +1,77 @@
+{
+  "target_specificity_from_paper": 0.7972972972972973,
+  "paper_false_missing_per_overcalled_opg": 2.7333333333333334,
+  "implied_p_shift": 0.006787290205657553,
+  "paper_specificity_wilson_ci": [
+    0.6921222305619936,
+    0.8731292519590741
+  ],
+  "implied_p_shift_range_for_paper_ci": [
+    0.0035876850615374116,
+    0.011822913358133897
+  ],
+  "complete_dentitions_used": 263,
+  "curve": [
+    {
+      "p_shift": 0.0,
+      "specificity": 0.9585551330798479,
+      "false_missing_per_overcalled": 1.0275229357798166,
+      "n": 5260
+    },
+    {
+      "p_shift": 0.0025,
+      "specificity": 0.8956273764258555,
+      "false_missing_per_overcalled": 1.0546448087431695,
+      "n": 5260
+    },
+    {
+      "p_shift": 0.005,
+      "specificity": 0.843916349809886,
+      "false_missing_per_overcalled": 1.07673568818514,
+      "n": 5260
+    },
+    {
+      "p_shift": 0.0075,
+      "specificity": 0.7787072243346007,
+      "false_missing_per_overcalled": 1.1151202749140894,
+      "n": 5260
+    },
+    {
+      "p_shift": 0.01,
+      "specificity": 0.7374524714828897,
+      "false_missing_per_overcalled": 1.165097755249819,
+      "n": 5260
+    },
+    {
+      "p_shift": 0.0125,
+      "specificity": 0.6752851711026616,
+      "false_missing_per_overcalled": 1.189695550351288,
+      "n": 5260
+    },
+    {
+      "p_shift": 0.015,
+      "specificity": 0.6359315589353612,
+      "false_missing_per_overcalled": 1.2140992167101827,
+      "n": 5260
+    },
+    {
+      "p_shift": 0.02,
+      "specificity": 0.5551330798479087,
+      "false_missing_per_overcalled": 1.2995726495726496,
+      "n": 5260
+    },
+    {
+      "p_shift": 0.025,
+      "specificity": 0.48193916349809884,
+      "false_missing_per_overcalled": 1.3493577981651377,
+      "n": 5260
+    },
+    {
+      "p_shift": 0.03,
+      "specificity": 0.4214828897338403,
+      "false_missing_per_overcalled": 1.4347683207361157,
+      "n": 5260
+    }
+  ],
+  "note": "p_miss = 0 so that only label shifts (plus 5% low-confidence duplicates and 0.5 false positives) act"
+}

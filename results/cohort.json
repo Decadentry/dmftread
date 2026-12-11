@@ -1,0 +1,20 @@
+{
+  "n_opg": 634,
+  "n_tooth_boxes": 18095,
+  "opg_with_duplicate_position_labels": 16,
+  "pairs_of_different_teeth_with_iou_gt_0.5": 38,
+  "overlap_pairs_non_adjacent": 1,
+  "overlap_pairs_iou_gt_0.8": 4,
+  "boxes_per_opg_mean": 28.541009463722396,
+  "boxes_per_opg_range": [
+    6,
+    40
+  ],
+  "opg_with_more_than_28_boxes": 381,
+  "third_molars_per_opg_mean": 2.3722397476340693,
+  "truth_M_mean": 1.889589905362776,
+  "truth_M_max": 22,
+  "opg_with_tooth_loss": 371,
+  "opg_with_3plus_missing": 172,
+  "source": "DENTEX 2023 training_data/quadrant_enumeration (CC BY-NC-SA 4.0); ground-truth boxes used as error-free detections"
+}
