@@ -4,6 +4,14 @@ title: "dmftread: position-aware DMFT read-outs and agreement statistics for den
 version: 1.0.0
 date-released: 2026-12-11
 license: MIT
+doi: "10.5281/zenodo.25102241"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25102240"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25102241"
+    description: "Version 1.0.0"
 repository-code: "https://github.com/Decadentry/dmftread"
 authors:
   - family-names: "Boustani Hezarani"

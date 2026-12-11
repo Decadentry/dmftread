@@ -3,6 +3,7 @@
 [![tests](https://github.com/Decadentry/dmftread/actions/workflows/tests.yml/badge.svg)](https://github.com/Decadentry/dmftread/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25102240.svg)](https://doi.org/10.5281/zenodo.25102240)
 
 **Position-aware DMFT read-outs for panoramic-radiograph tooth detectors, with read-out stress tests on public
 ground truth and agreement statistics for count endpoints.**
@@ -175,7 +176,9 @@ The authors have not reviewed or endorsed this tool.
 ## How to cite
 
 See [CITATION.cff](CITATION.cff). Hossein Boustani Hezarani (2026). dmftread: position-aware DMFT read-outs and
-agreement statistics for dental detectors. Decadentry. Software DOI: to be added at release.
+agreement statistics for dental detectors (v1.0.0). Decadentry. Zenodo.
+[doi:10.5281/zenodo.25102241](https://doi.org/10.5281/zenodo.25102241) (all versions:
+[10.5281/zenodo.25102240](https://doi.org/10.5281/zenodo.25102240)). Technical note: [docs/technical_note.pdf](docs/technical_note.pdf).
 
 Related Decadentry tools: [dentagree](https://github.com/Decadentry/dentagree) (observer agreement),
 [dentmetrics](https://github.com/Decadentry/dentmetrics) (metrics for dental AI).

@@ -1,0 +1,76 @@
+\begin{thebibliography}{9}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Saravi et~al.(2026)Saravi, Shavlokhova, T{\"u}rky, Singh, Schrader,
+  Vollmer, K{\"u}bler, Sproll, and Schorn]{saravi2026}
+Babak Saravi, Veronika Shavlokhova, A.~T{\"u}rky, D.~D. Singh, F.~Schrader,
+  A.~Vollmer, N.~K{\"u}bler, C.~Sproll, and L.~Schorn.
+\newblock Development and external validation of an {AI} pipeline for automated
+  estimation of a radiographic {DMFT} ({rDMFT}) score from panoramic
+  radiographs: a feasibility study.
+\newblock \emph{Clinical Oral Investigations}, 30\penalty0 (11):\penalty0 527,
+  2026.
+\newblock \doi{10.1007/s00784-026-07214-x}.
+
+\bibitem[Hamamci et~al.(2023)Hamamci, Er, Durugol, Cakmak, de~la Rosa,
+  et~al.]{hamamci2023}
+Ibrahim~Ethem Hamamci, Sezgin Er, Omer~Faruk Durugol, Gulsade~Rabia Cakmak,
+  Ezequiel de~la Rosa, et~al.
+\newblock {DENTEX}: Dental enumeration and tooth pathosis detection benchmark
+  for panoramic {X}-ray.
+\newblock arXiv:2305.19112, 2023.
+\newblock URL \url{https://arxiv.org/abs/2305.19112}.
+
+\bibitem[Shrout and Fleiss(1979)]{shrout1979}
+Patrick~E. Shrout and Joseph~L. Fleiss.
+\newblock Intraclass correlations: uses in assessing rater reliability.
+\newblock \emph{Psychological Bulletin}, 86\penalty0 (2):\penalty0 420--428,
+  1979.
+\newblock \doi{10.1037/0033-2909.86.2.420}.
+
+\bibitem[McGraw and Wong(1996)]{mcgraw1996}
+Kenneth~O. McGraw and S.~P. Wong.
+\newblock Forming inferences about some intraclass correlation coefficients.
+\newblock \emph{Psychological Methods}, 1\penalty0 (1):\penalty0 30--46, 1996.
+\newblock \doi{10.1037/1082-989X.1.1.30}.
+
+\bibitem[Bland and Altman(1986)]{bland1986}
+J.~Martin Bland and Douglas~G. Altman.
+\newblock Statistical methods for assessing agreement between two methods of
+  clinical measurement.
+\newblock \emph{The Lancet}, 327\penalty0 (8476):\penalty0 307--310, 1986.
+\newblock \doi{10.1016/S0140-6736(86)90837-8}.
+
+\bibitem[Bland and Altman(1999)]{bland1999}
+J.~Martin Bland and Douglas~G. Altman.
+\newblock Measuring agreement in method comparison studies.
+\newblock \emph{Statistical Methods in Medical Research}, 8\penalty0
+  (2):\penalty0 135--160, 1999.
+\newblock \doi{10.1177/096228029900800204}.
+
+\bibitem[Wilson(1927)]{wilson1927}
+Edwin~B. Wilson.
+\newblock Probable inference, the law of succession, and statistical inference.
+\newblock \emph{Journal of the American Statistical Association}, 22\penalty0
+  (158):\penalty0 209--212, 1927.
+\newblock \doi{10.1080/01621459.1927.10502953}.
+
+\bibitem[Spearman(1910)]{spearman1910}
+Charles Spearman.
+\newblock Correlation calculated from faulty data.
+\newblock \emph{British Journal of Psychology}, 3\penalty0 (3):\penalty0
+  271--295, 1910.
+\newblock \doi{10.1111/j.2044-8295.1910.tb00206.x}.
+
+\bibitem[Brown(1910)]{brown1910}
+William Brown.
+\newblock Some experimental results in the correlation of mental abilities.
+\newblock \emph{British Journal of Psychology}, 3\penalty0 (3):\penalty0
+  296--322, 1910.
+\newblock \doi{10.1111/j.2044-8295.1910.tb00207.x}.
+
+\end{thebibliography}
