@@ -178,7 +178,8 @@ The authors have not reviewed or endorsed this tool.
 See [CITATION.cff](CITATION.cff). Hossein Boustani Hezarani (2026). dmftread: position-aware DMFT read-outs and
 agreement statistics for dental detectors (v1.0.0). Decadentry. Zenodo.
 [doi:10.5281/zenodo.25102241](https://doi.org/10.5281/zenodo.25102241) (all versions:
-[10.5281/zenodo.25102240](https://doi.org/10.5281/zenodo.25102240)). Technical note: [docs/technical_note.pdf](docs/technical_note.pdf).
+[10.5281/zenodo.25102240](https://doi.org/10.5281/zenodo.25102240)). Technical note: [docs/technical_note.pdf](docs/technical_note.pdf), also on Zenodo:
+[doi:10.5281/zenodo.25102340](https://doi.org/10.5281/zenodo.25102340).
 
 Related Decadentry tools: [dentagree](https://github.com/Decadentry/dentagree) (observer agreement),
 [dentmetrics](https://github.com/Decadentry/dentmetrics) (metrics for dental AI).
